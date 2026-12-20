@@ -4,9 +4,27 @@
 <style>
   .route{stroke-dasharray:3 7;animation:dash 16s linear infinite}
   .pulse{animation:pulse 3.2s ease-in-out infinite}
+  .up{opacity:0;animation:up .9s cubic-bezier(.2,.7,.2,1) forwards}
+  .d1{animation-delay:.15s}.d2{animation-delay:.35s}.d3{animation-delay:.55s}
+  .d4{animation-delay:.75s}.d5{animation-delay:.95s}.d6{animation-delay:1.15s}
+  .ping{transform-box:fill-box;transform-origin:center;animation:ping 3s ease-out infinite}
+  .blink{animation:blink 1.1s steps(1) infinite}
+  .gauge{stroke-dasharray:120;stroke-dashoffset:120;animation:gauge 2.2s .5s cubic-bezier(.2,.7,.2,1) forwards}
+  .boost{transform-box:fill-box;transform-origin:center;animation:boost 3s ease-in-out infinite}
+  .scanline{animation:scan 3.6s ease-in-out infinite}
+  .cardhi{animation:cardhi 6s ease-in-out infinite}
+  .bob{animation:bob 2.4s ease-in-out infinite}
   @keyframes dash{to{stroke-dashoffset:-200}}
   @keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
-  @media (prefers-reduced-motion: reduce){.route,.pulse{animation:none}}
+  @keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+  @keyframes ping{0%{transform:scale(.4);opacity:.9}80%,100%{transform:scale(2.6);opacity:0}}
+  @keyframes blink{0%,55%{opacity:1}56%,100%{opacity:0}}
+  @keyframes gauge{to{stroke-dashoffset:34}}
+  @keyframes boost{0%,100%{transform:scale(1)}50%{transform:scale(1.07)}}
+  @keyframes scan{0%{transform:translateY(0);opacity:0}12%{opacity:1}88%{opacity:1}100%{transform:translateY(196px);opacity:0}}
+  @keyframes cardhi{0%,100%{stroke:#2A343F}50%{stroke:#F2C230}}
+  @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(5px)}}
+  @media (prefers-reduced-motion: reduce){.route,.pulse,.up,.ping,.blink,.gauge,.boost,.scanline,.cardhi,.bob{animation:none}.up{opacity:1}.gauge{stroke-dashoffset:34}}
 </style>
 <rect width="1200" height="580" fill="#101418"/>
 <rect x="24" y="24" width="1152" height="532" fill="none" stroke="#2A343F"/>
@@ -20,11 +38,11 @@
     <rect x="196" y="104" width="40" height="6" rx="3" fill="#39454F"/>
     <text x="216" y="146" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="10" letter-spacing="2.5" fill="#68737F">RAM</text>
     <path d="M178 196 A44 44 0 0 1 254 196" fill="none" stroke="#2A343F" stroke-width="9" stroke-linecap="round"/>
-    <path d="M178 196 A44 44 0 0 1 240 162" fill="none" stroke="#F2C230" stroke-width="9" stroke-linecap="round"/>
+    <path class="gauge" d="M178 196 A44 44 0 0 1 240 162" fill="none" stroke="#F2C230" stroke-width="9" stroke-linecap="round"/>
     <text x="216" y="196" text-anchor="middle" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="22" font-weight="800" fill="#F2EFE6">62%</text>
     <text x="216" y="214" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="9.5" fill="#68737F">USED · ON-DEVICE</text>
     <g fill="#2A343F"><rect x="176" y="232" width="80" height="7" rx="3.5"/><rect x="176" y="248" width="58" height="7" rx="3.5"/><rect x="176" y="264" width="68" height="7" rx="3.5"/></g>
-    <rect x="184" y="290" width="64" height="24" rx="12" fill="#F2C230"/>
+    <g class="boost"><rect x="184" y="290" width="64" height="24" rx="12" fill="#F2C230"/></g>
     <text x="216" y="306" text-anchor="middle" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" font-weight="800" fill="#101418">BOOST</text>
         <text x="88" y="424" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="23" font-weight="800" fill="#F2EFE6">Ramzy</text>
         <text x="88" y="448" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#9AA7B4">RAM manager &amp; focus mode for low-RAM</text><text x="88" y="468" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#9AA7B4">phones. No ads, no trackers.</text>
@@ -46,7 +64,8 @@
         <circle cx="534" cy="305" r="8" fill="none" stroke="#2FBF9B" stroke-width="1.8"/>
         <path d="M530 305 l3 3 l6 -6" fill="none" stroke="#2FBF9B" stroke-width="1.8"/>
         <text x="552" y="310" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="12.5" letter-spacing="2" fill="#F2EFE6">VERIFY</text>
-    <path d="M600 334 V352" stroke="#2FBF9B" stroke-width="2"/><path d="M594 344 L600 354 L606 344" fill="none" stroke="#2FBF9B" stroke-width="2"/>
+    <rect class="scanline" x="512" y="150" width="176" height="3" fill="#F2C230" opacity="0"/>
+    <path class="bob" d="M600 334 V352" stroke="#2FBF9B" stroke-width="2"/><path d="M594 344 L600 354 L606 344" fill="none" stroke="#2FBF9B" stroke-width="2"/>
     <rect x="512" y="356" width="176" height="30" rx="5" fill="none" stroke="#2FBF9B"/>
     <text x="600" y="375" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#2FBF9B">summary · 416 tokens</text>
         <text x="448" y="424" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="23" font-weight="800" fill="#F2EFE6">LensaREA</text>
@@ -63,22 +82,22 @@
     <text x="820" y="170" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#F2EFE6">Katalog UMKM</text>
     <circle class="pulse" cx="1092" cy="164" r="4" fill="#2FBF9B"/>
     <text x="1100" y="168" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="10" letter-spacing="2.5" fill="#2FBF9B">LIVE</text>
-    <rect x="820" y="196" width="90" height="70" rx="5" fill="#1B232C" stroke="#2A343F"/>
+    <rect class="cardhi" style="animation-delay:0.0s" x="820" y="196" width="90" height="70" rx="5" fill="#1B232C" stroke="#2A343F"/>
             <rect x="830" y="206" width="70" height="26" rx="3" fill="#2A343F"/>
             <rect x="830" y="240" width="46" height="6" rx="3" fill="#39454F"/>
-            <rect x="830" y="251" width="30" height="6" rx="3" fill="#F2C230" opacity=".75"/><rect x="922" y="196" width="90" height="70" rx="5" fill="#1B232C" stroke="#2A343F"/>
+            <rect x="830" y="251" width="30" height="6" rx="3" fill="#F2C230" opacity=".75"/><rect class="cardhi" style="animation-delay:1.0s" x="922" y="196" width="90" height="70" rx="5" fill="#1B232C" stroke="#2A343F"/>
             <rect x="932" y="206" width="70" height="26" rx="3" fill="#2A343F"/>
             <rect x="932" y="240" width="46" height="6" rx="3" fill="#39454F"/>
-            <rect x="932" y="251" width="30" height="6" rx="3" fill="#F2C230" opacity=".75"/><rect x="1024" y="196" width="90" height="70" rx="5" fill="#1B232C" stroke="#2A343F"/>
+            <rect x="932" y="251" width="30" height="6" rx="3" fill="#F2C230" opacity=".75"/><rect class="cardhi" style="animation-delay:2.0s" x="1024" y="196" width="90" height="70" rx="5" fill="#1B232C" stroke="#2A343F"/>
             <rect x="1034" y="206" width="70" height="26" rx="3" fill="#2A343F"/>
             <rect x="1034" y="240" width="46" height="6" rx="3" fill="#39454F"/>
-            <rect x="1034" y="251" width="30" height="6" rx="3" fill="#F2C230" opacity=".75"/><rect x="820" y="278" width="90" height="70" rx="5" fill="#1B232C" stroke="#2A343F"/>
+            <rect x="1034" y="251" width="30" height="6" rx="3" fill="#F2C230" opacity=".75"/><rect class="cardhi" style="animation-delay:3.0s" x="820" y="278" width="90" height="70" rx="5" fill="#1B232C" stroke="#2A343F"/>
             <rect x="830" y="288" width="70" height="26" rx="3" fill="#2A343F"/>
             <rect x="830" y="322" width="46" height="6" rx="3" fill="#39454F"/>
-            <rect x="830" y="333" width="30" height="6" rx="3" fill="#F2C230" opacity=".75"/><rect x="922" y="278" width="90" height="70" rx="5" fill="#1B232C" stroke="#2A343F"/>
+            <rect x="830" y="333" width="30" height="6" rx="3" fill="#F2C230" opacity=".75"/><rect class="cardhi" style="animation-delay:4.0s" x="922" y="278" width="90" height="70" rx="5" fill="#1B232C" stroke="#2A343F"/>
             <rect x="932" y="288" width="70" height="26" rx="3" fill="#2A343F"/>
             <rect x="932" y="322" width="46" height="6" rx="3" fill="#39454F"/>
-            <rect x="932" y="333" width="30" height="6" rx="3" fill="#F2C230" opacity=".75"/><rect x="1024" y="278" width="90" height="70" rx="5" fill="#1B232C" stroke="#2A343F"/>
+            <rect x="932" y="333" width="30" height="6" rx="3" fill="#F2C230" opacity=".75"/><rect class="cardhi" style="animation-delay:5.0s" x="1024" y="278" width="90" height="70" rx="5" fill="#1B232C" stroke="#2A343F"/>
             <rect x="1034" y="288" width="70" height="26" rx="3" fill="#2A343F"/>
             <rect x="1034" y="322" width="46" height="6" rx="3" fill="#39454F"/>
             <rect x="1034" y="333" width="30" height="6" rx="3" fill="#F2C230" opacity=".75"/>
