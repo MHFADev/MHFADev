@@ -17,7 +17,7 @@
 
 <p align="center">
   <a href="https://www.npmjs.com/package/lensa-rea"><img src="https://img.shields.io/npm/v/lensa-rea?label=lensa-rea%20on%20npm&style=flat-square&color=F2C230&labelColor=101418" alt="LensaREA npm version, live" /></a>
-  <a href="https://www.npmjs.com/package/lensa-rea"><img src="https://img.shields.io/npm/dm/lensa-rea?label=npm%20downloads%2Fmonth&style=flat-square&color=2FBF9B&labelColor=101418" alt="LensaREA npm downloads per month, live" /></a>
+  <a href="https://github.com/MHFADev/lensa-rea"><img src="https://img.shields.io/github/stars/MHFADev/lensa-rea?label=lensa-rea%20stars&style=flat-square&color=2FBF9B&labelColor=101418" alt="LensaREA GitHub stars, live" /></a>
   <a href="https://github.com/MHFADev/ramzy/releases/latest"><img src="https://img.shields.io/github/v/release/MHFADev/ramzy?label=Ramzy%20latest&style=flat-square&color=F2C230&labelColor=101418" alt="Ramzy latest release, live" /></a>
   <img src="https://img.shields.io/github/stars/MHFADev?label=total%20stars&style=flat-square&color=F2EFE6&labelColor=101418" alt="Total GitHub stars, live" />
   <img src="https://img.shields.io/github/followers/MHFADev?label=followers&style=flat-square&color=F2EFE6&labelColor=101418" alt="GitHub followers, live" />
@@ -34,7 +34,7 @@
 </p>
 
 > [!NOTE]
-> Every number on this page is live: npm version and downloads, the latest Ramzy release, stars, followers, streak, and the generated panels below all refresh from real data. Nothing here is a typed-in statistic.
+> Every number on this page is live: npm version, the latest Ramzy release, stars, followers, streak, and the generated panels below all refresh from real data. Nothing here is a typed-in statistic.
 
 ---
 
