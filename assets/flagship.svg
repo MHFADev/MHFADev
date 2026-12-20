@@ -1,0 +1,88 @@
+<svg width="1200" height="580" viewBox="0 0 1200 580" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="t d">
+<title id="t">Flagship projects</title><desc id="d">Ramzy, LensaREA, and E-Catalog UMKM Kemayoran.</desc>
+
+<style>
+  .route{stroke-dasharray:3 7;animation:dash 16s linear infinite}
+  .pulse{animation:pulse 3.2s ease-in-out infinite}
+  @keyframes dash{to{stroke-dashoffset:-200}}
+  @keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
+  @media (prefers-reduced-motion: reduce){.route,.pulse{animation:none}}
+</style>
+<rect width="1200" height="580" fill="#101418"/>
+<rect x="24" y="24" width="1152" height="532" fill="none" stroke="#2A343F"/>
+<text x="64" y="52" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="11" letter-spacing="2.5" fill="#9AA7B4">FLAGSHIP — THREE PRODUCTS, THREE SURFACES</text>
+
+        <rect x="64" y="64" width="352" height="452" rx="8" fill="#161C22" stroke="#2A343F"/>
+        <text x="88" y="94" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="11" letter-spacing="2.5" fill="#F2C230">01 · ANDROID</text>
+        
+    <rect x="150" y="96" width="132" height="252" rx="16" fill="#101418" stroke="#39454F" stroke-width="1.5"/>
+    <rect x="162" y="118" width="108" height="208" rx="8" fill="#1B232C"/>
+    <rect x="196" y="104" width="40" height="6" rx="3" fill="#39454F"/>
+    <text x="216" y="146" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="10" letter-spacing="2.5" fill="#68737F">RAM</text>
+    <path d="M178 196 A44 44 0 0 1 254 196" fill="none" stroke="#2A343F" stroke-width="9" stroke-linecap="round"/>
+    <path d="M178 196 A44 44 0 0 1 240 162" fill="none" stroke="#F2C230" stroke-width="9" stroke-linecap="round"/>
+    <text x="216" y="196" text-anchor="middle" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="22" font-weight="800" fill="#F2EFE6">62%</text>
+    <text x="216" y="214" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="9.5" fill="#68737F">USED · ON-DEVICE</text>
+    <g fill="#2A343F"><rect x="176" y="232" width="80" height="7" rx="3.5"/><rect x="176" y="248" width="58" height="7" rx="3.5"/><rect x="176" y="264" width="68" height="7" rx="3.5"/></g>
+    <rect x="184" y="290" width="64" height="24" rx="12" fill="#F2C230"/>
+    <text x="216" y="306" text-anchor="middle" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" font-weight="800" fill="#101418">BOOST</text>
+        <text x="88" y="424" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="23" font-weight="800" fill="#F2EFE6">Ramzy</text>
+        <text x="88" y="448" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#9AA7B4">RAM manager &amp; focus mode for low-RAM</text><text x="88" y="468" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#9AA7B4">phones. No ads, no trackers.</text>
+        <text x="88" y="500" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="10" letter-spacing="2.5" fill="#68737F">V4.16.3</text>
+        <rect x="424" y="64" width="352" height="452" rx="8" fill="#161C22" stroke="#2A343F"/>
+        <text x="448" y="94" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="11" letter-spacing="2.5" fill="#9AA7B4">02 · AI TOOLING</text>
+        
+    <rect x="512" y="104" width="176" height="56" rx="5" fill="#101418" stroke="#39454F" stroke-dasharray="5 4"/>
+    <text x="600" y="130" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="13" fill="#9AA7B4">artifact · 24 MB</text>
+    <text x="600" y="150" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="10.5" fill="#68737F">decoys inside</text>
+    <path d="M600 160 V190" stroke="#F2C230" stroke-width="2"/><path d="M594 182 L600 192 L606 182" fill="none" stroke="#F2C230" stroke-width="2"/>
+    <rect x="512" y="196" width="176" height="34" rx="5" fill="#1B232C" stroke="#39454F"/>
+        <circle cx="534" cy="213" r="8" fill="none" stroke="#2FBF9B" stroke-width="1.8"/>
+        <path d="M530 213 l3 3 l6 -6" fill="none" stroke="#2FBF9B" stroke-width="1.8"/>
+        <text x="552" y="218" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="12.5" letter-spacing="2" fill="#F2EFE6">SCAN</text><rect x="512" y="242" width="176" height="34" rx="5" fill="#1B232C" stroke="#39454F"/>
+        <circle cx="534" cy="259" r="8" fill="none" stroke="#2FBF9B" stroke-width="1.8"/>
+        <path d="M530 259 l3 3 l6 -6" fill="none" stroke="#2FBF9B" stroke-width="1.8"/>
+        <text x="552" y="264" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="12.5" letter-spacing="2" fill="#F2EFE6">CLEAN</text><rect x="512" y="288" width="176" height="34" rx="5" fill="#1B232C" stroke="#39454F"/>
+        <circle cx="534" cy="305" r="8" fill="none" stroke="#2FBF9B" stroke-width="1.8"/>
+        <path d="M530 305 l3 3 l6 -6" fill="none" stroke="#2FBF9B" stroke-width="1.8"/>
+        <text x="552" y="310" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="12.5" letter-spacing="2" fill="#F2EFE6">VERIFY</text>
+    <path d="M600 334 V352" stroke="#2FBF9B" stroke-width="2"/><path d="M594 344 L600 354 L606 344" fill="none" stroke="#2FBF9B" stroke-width="2"/>
+    <rect x="512" y="356" width="176" height="30" rx="5" fill="none" stroke="#2FBF9B"/>
+    <text x="600" y="375" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#2FBF9B">summary · 416 tokens</text>
+        <text x="448" y="424" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="23" font-weight="800" fill="#F2EFE6">LensaREA</text>
+        <text x="448" y="448" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#9AA7B4">Scan, clean, verify — before an agent</text><text x="448" y="468" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#9AA7B4">burns tokens on poisoned artifacts.</text>
+        <text x="448" y="500" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="10" letter-spacing="2.5" fill="#68737F">416-TOKEN SUMMARY</text>
+        <rect x="784" y="64" width="352" height="452" rx="8" fill="#161C22" stroke="#2A343F"/>
+        <text x="808" y="94" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="11" letter-spacing="2.5" fill="#9AA7B4">03 · WEB PLATFORM</text>
+        
+    <rect x="808" y="104" width="316" height="264" rx="8" fill="#101418" stroke="#39454F" stroke-width="1.5"/>
+    <line x1="808" y1="140" x2="1124" y2="140" stroke="#2A343F"/>
+    <circle cx="830" cy="122" r="4" fill="#39454F"/><circle cx="846" cy="122" r="4" fill="#39454F"/><circle cx="862" cy="122" r="4" fill="#39454F"/>
+    <rect x="884" y="113" width="168" height="18" rx="9" fill="#1B232C"/>
+    <text x="968" y="126" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="10" fill="#9AA7B4">umkmkemayoran.com</text>
+    <text x="820" y="170" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#F2EFE6">Katalog UMKM</text>
+    <circle class="pulse" cx="1092" cy="164" r="4" fill="#2FBF9B"/>
+    <text x="1100" y="168" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="10" letter-spacing="2.5" fill="#2FBF9B">LIVE</text>
+    <rect x="820" y="196" width="90" height="70" rx="5" fill="#1B232C" stroke="#2A343F"/>
+            <rect x="830" y="206" width="70" height="26" rx="3" fill="#2A343F"/>
+            <rect x="830" y="240" width="46" height="6" rx="3" fill="#39454F"/>
+            <rect x="830" y="251" width="30" height="6" rx="3" fill="#F2C230" opacity=".75"/><rect x="922" y="196" width="90" height="70" rx="5" fill="#1B232C" stroke="#2A343F"/>
+            <rect x="932" y="206" width="70" height="26" rx="3" fill="#2A343F"/>
+            <rect x="932" y="240" width="46" height="6" rx="3" fill="#39454F"/>
+            <rect x="932" y="251" width="30" height="6" rx="3" fill="#F2C230" opacity=".75"/><rect x="1024" y="196" width="90" height="70" rx="5" fill="#1B232C" stroke="#2A343F"/>
+            <rect x="1034" y="206" width="70" height="26" rx="3" fill="#2A343F"/>
+            <rect x="1034" y="240" width="46" height="6" rx="3" fill="#39454F"/>
+            <rect x="1034" y="251" width="30" height="6" rx="3" fill="#F2C230" opacity=".75"/><rect x="820" y="278" width="90" height="70" rx="5" fill="#1B232C" stroke="#2A343F"/>
+            <rect x="830" y="288" width="70" height="26" rx="3" fill="#2A343F"/>
+            <rect x="830" y="322" width="46" height="6" rx="3" fill="#39454F"/>
+            <rect x="830" y="333" width="30" height="6" rx="3" fill="#F2C230" opacity=".75"/><rect x="922" y="278" width="90" height="70" rx="5" fill="#1B232C" stroke="#2A343F"/>
+            <rect x="932" y="288" width="70" height="26" rx="3" fill="#2A343F"/>
+            <rect x="932" y="322" width="46" height="6" rx="3" fill="#39454F"/>
+            <rect x="932" y="333" width="30" height="6" rx="3" fill="#F2C230" opacity=".75"/><rect x="1024" y="278" width="90" height="70" rx="5" fill="#1B232C" stroke="#2A343F"/>
+            <rect x="1034" y="288" width="70" height="26" rx="3" fill="#2A343F"/>
+            <rect x="1034" y="322" width="46" height="6" rx="3" fill="#39454F"/>
+            <rect x="1034" y="333" width="30" height="6" rx="3" fill="#F2C230" opacity=".75"/>
+        <text x="808" y="424" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="23" font-weight="800" fill="#F2EFE6">E-Catalog UMKM</text>
+        <text x="808" y="448" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#9AA7B4">Digital catalog for local MSMEs in</text><text x="808" y="468" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#9AA7B4">Kemayoran, Bogor. Next.js + Supabase.</text>
+        <text x="808" y="500" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="10" letter-spacing="2.5" fill="#68737F">LIVE IN PRODUCTION</text>
+</svg>
