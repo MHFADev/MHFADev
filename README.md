@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2200&pause=900&color=22D3EE&center=true&vCenter=true&width=780&lines=Hi%2C+I%27m+Hilmi+%E2%80%94+welcome+to+my+workshop.;I+build+interfaces+people+love+to+use.;Frontend+engineer+%E2%80%A2+Design-minded+%E2%80%A2+Ship-obsessed.;Currently+crafting+with+React%2C+Next.js+%26+AI." alt="Animated introduction" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2200&pause=900&color=22D3EE&center=true&vCenter=true&width=780&lines=Hi%2C+I%27m+Hilmi+%E2%80%94+independent+developer+from+Indonesia.;I+build+Android+tools%2C+web+products+%26+AI+dev+tools.;Creator+of+Ramzy+%26+LensaREA.;Ship+small.+Ship+real.+Ship+often." alt="Animated introduction" />
 </p>
 
 <p align="center">
@@ -13,7 +13,7 @@
   <img src="https://img.shields.io/github/followers/MHFADev?label=FOLLOWERS&style=flat-square&color=8b5cf6&logo=github&logoColor=white" alt="GitHub followers" />
   <img src="https://img.shields.io/github/stars/MHFADev?label=STARS&style=flat-square&color=fbbf24&logo=github&logoColor=white" alt="GitHub stars" />
   <a href="https://mhilmi.my.id"><img src="https://img.shields.io/badge/PORTFOLIO-22D3EE?style=flat-square&logo=vercel&logoColor=06111F&labelColor=06111F" alt="Portfolio" /></a>
-  <a href="https://instagram.com/mieeg0reng"><img src="https://img.shields.io/badge/INSTAGRAM-F472B6?style=flat-square&logo=instagram&logoColor=white&labelColor=06111F" alt="Instagram" /></a>
+  <a href="https://instagram.com/mhilmi.fa"><img src="https://img.shields.io/badge/INSTAGRAM-F472B6?style=flat-square&logo=instagram&logoColor=white&labelColor=06111F" alt="Instagram" /></a>
   <a href="mailto:hilmi.firjatullah12@gmail.com"><img src="https://img.shields.io/badge/EMAIL-FBBF24?style=flat-square&logo=gmail&logoColor=06111F&labelColor=06111F" alt="Email" /></a>
 </p>
 
@@ -29,17 +29,17 @@
 
 ## 🧬 `about`
 
-I am **Hilmi**, the developer behind **MHFADev**. I build web products with a sharp visual point of view, clean interaction patterns, and a practical path from first concept to deployed experience. Interface-first: understand the flow, design the feel, then engineer the details that make it dependable.
+I am **Hilmi Firjatullah**, the independent developer behind **MHFADev** — a TJKT (computer & network engineering) student and IT & ICT intern from Indonesia. I build and ship real products: **Ramzy**, a lightweight Android RAM manager & focus mode with no ads or trackers; **LensaREA**, an npm-published pre-token gate that protects AI agents from poisoned artifacts; and live web platforms for local businesses and schools. Interface-first, but never interface-only: understand the flow, design the feel, then engineer the details that make it dependable.
 
 <details open>
 <summary><strong>OPEN // CURRENT MODE</strong></summary>
 
 | System signal | Current state |
 | :-- | :-- |
-| **Focus** | Responsive interfaces, frontend systems, and product polish. |
+| **Focus** | Android tools, web products, and AI developer tooling — shipped, not just demoed. |
 | **Workflow** | Explore the concept → prototype the flow → refine the details → ship. |
 | **Creative edge** | AI-assisted iteration combined with deliberate visual judgment. |
-| **Availability** | Open to compelling web collaborations and product experiments. |
+| **Availability** | Open to collaborations, freelance web/Android work, and interesting product experiments. |
 
 </details>
 
@@ -98,24 +98,27 @@ Five custom SVG instruments, generated from GitHub's API and refreshed automatic
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,nodejs,express,python,postgres,mysql,git,github,figma,vercel,vite&theme=dark&perline=17" alt="Technology toolkit" />
+    <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,nodejs,express,python,kotlin,android,postgres,mysql,supabase,git,github,figma,vercel,vite&theme=dark&perline=10" alt="Technology toolkit" />
   </a>
 </p>
 
 | Layer | Tools I reach for |
 | :-- | :-- |
 | **Interface** | HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS |
-| **Application** | Node.js, Express, Python, PostgreSQL, MySQL |
+| **Mobile** | Android (Java/Kotlin), on-device performance, no-tracker design |
+| **Application** | Node.js, Express, Python, PostgreSQL, MySQL, Supabase |
 | **Delivery** | Figma, Git, GitHub, Vercel, Vite — and a healthy amount of iteration |
 
 ## 🚀 `project-modules`
 
 | Module | What it explores | Entry point |
 | :-- | :-- | :-- |
-| **SmartSort CLI** | Intelligent file management for cleaner everyday workflows. | [Open module →](https://github.com/MHFADev/smartsort-cli) |
-| **Lingkoraq** | A TypeScript product experiment from the MHFADev workshop. | [Open module →](https://github.com/MHFADev/Lingkoraq) |
-| **IT Support Bekasi** | A focused service presence for technical support. | [Open module →](https://github.com/MHFADev/it-support-bekasi-site) |
-| **Portfolio** | A curated window into work, experiments, and visual direction. | [Open module →](https://mhilmi.my.id) |
+| **LensaREA** | Pre-token gate for REA against BLA anti-agent hardening — scan, clean, verify before your AI agent burns tokens. Published on npm. | [Repo →](https://github.com/MHFADev/lensa-rea) · [npm →](https://www.npmjs.com/package/lensa-rea) |
+| **Ramzy** | Lightweight Android RAM manager & focus mode for low-RAM phones. No ads, no trackers, everything on-device. GPL-3.0. | [Repo →](https://github.com/MHFADev/ramzy) · [Site →](https://ramzyapp.vercel.app) |
+| **E-Catalog UMKM Kemayoran** | Live digital catalog platform for local MSMEs in Kemayoran, Bogor — Next.js 16 + Supabase, admin & seller management. | [Repo →](https://github.com/MHFADev/E-catalog) · [Live →](https://umkmkemayoran.com) |
+| **Portfolio** | Motion-led personal portfolio: scroll-scrubbed hero, ID/EN auto-translation, admin panel. | [Repo →](https://github.com/MHFADev/New-porto) · [Live →](https://mhilmi.my.id) |
+| **SmartSort CLI** | Offline-first CLI that organizes, analyzes and cleans your files — smart sorting and SHA256 duplicate detection. | [Open module →](https://github.com/MHFADev/smartsort-cli) |
+| **HandTracking** | Real-time hand-tracking AR camera with 11 cyberpunk filters and gesture controls, powered by MediaPipe. | [Open module →](https://github.com/MHFADev/HandTracking) |
 
 <p align="center">
   <a href="https://github.com/MHFADev?tab=repositories"><img src="https://img.shields.io/badge/VIEW_ALL_REPOSITORIES-0B1028?style=for-the-badge&logo=github&logoColor=22D3EE&labelColor=E2E8F0" alt="View all repositories" /></a>
@@ -126,7 +129,7 @@ Five custom SVG instruments, generated from GitHub's API and refreshed automatic
 <p align="center">
   <a href="mailto:hilmi.firjatullah12@gmail.com">EMAIL</a>&nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="https://github.com/MHFADev">GITHUB</a>&nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://instagram.com/mieeg0reng">INSTAGRAM</a>&nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://instagram.com/mhilmi.fa">INSTAGRAM</a>&nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="https://mhilmi.my.id">PORTFOLIO</a>
 </p>
 
